@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calc">  
+            <div class="display">
+            <div class="display-hist" id="hist">&nbsp;</div>
+            <div class="display-main" id="main">0</div>
+    </div>
+<div class="grid">
+    <button class="btn-clear span2" onclick="clearAll()">AC</button>
+    <button class="btn-clear" onclick="del()">⌫</button>
+ 
+
+   <button class="btn btn-num" onclick="num('1')">1</button>
+   <button class="btn btn-num" onclick="num('2')">2</button>
+   <button class="btn btn-num" onclick="num('3')">3</button>
+   <button class="btn btn-op" onclick="op('/')">÷</button>
+   
+
+    <button class="btn btn-num" onclick="num('4')">4</button>
+    <button class="btn btn-num" onclick="num('5')">5</button>
+    <button class="btn btn-num" onclick="num('6')">6</button>
+    <button class="btn btn-op" onclick="op('-')">-</button>
+
+      <button class="btn btn-num" onclick="num('7')">7</button>
+    <button class="btn btn-num" onclick="num('8')">8</button>
+    <button class="btn btn-num" onclick="num('9')">9</button>
+ <button class="btn btn-op" onclick="op('*')">x</button>
+
+   <button class="btn btn-op" onclick="op('%')">%</button>
+
+    <button class="btn btn-num" onclick="num('0')">0</button>
+    <button class="btn btn-num" onclick="dot()">.</button>
+    <button class="btn btn-op" onclick="op('+')">+</button>
+
+    <button class="btn btn-num span2" onclick="eq()">=</button>
+    <button class="btn btn-op" onclick="toggleSign()">+/-</button>
+</div>
+<script src="logica.js"></script>
+</body>
+</html>
